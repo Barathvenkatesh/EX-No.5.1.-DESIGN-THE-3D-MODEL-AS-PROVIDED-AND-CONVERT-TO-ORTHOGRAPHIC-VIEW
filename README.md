@@ -27,7 +27,7 @@ to create the given 3d model and convert it into orthographic view using fusion 
 
 6. use the trim option to remove the unwanted parts of the sketch.
 
-   [insert screenshot of completed sketch here]
+
 
 7. after completing the sketch, click on finish sketch.
 
